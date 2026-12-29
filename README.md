@@ -10,10 +10,10 @@ Bingo for a night with friends, played with songs instead of numbers. Pick a fol
 
 ### Download
 
-| | |
-|---|---|
-| **Mac** | [Music-Bingo-mac.dmg](../../releases/latest/download/Music-Bingo-mac.dmg) · Apple silicon and Intel |
-| **Windows** | [Music-Bingo-win.exe](../../releases/latest/download/Music-Bingo-win.exe) · 64-bit |
+<p>
+<a href="https://github.com/egorka172024/music-bingo/releases/latest/download/Music-Bingo-mac.dmg"><img src="docs/btn-mac-en.png" width="300" alt="Download for Mac"></a>
+<a href="https://github.com/egorka172024/music-bingo/releases/latest/download/Music-Bingo-win.exe"><img src="docs/btn-win-en.png" width="300" alt="Download for Windows"></a>
+</p>
 
 ![A song is playing](docs/song-en.png)
 

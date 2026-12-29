@@ -10,10 +10,10 @@
 
 ### Скачать
 
-| | |
-|---|---|
-| **Mac** | [Music-Bingo-mac.dmg](../../releases/latest/download/Music-Bingo-mac.dmg) · Apple silicon и Intel |
-| **Windows** | [Music-Bingo-win.exe](../../releases/latest/download/Music-Bingo-win.exe) · 64 бита |
+<p>
+<a href="https://github.com/egorka172024/music-bingo/releases/latest/download/Music-Bingo-mac.dmg"><img src="docs/btn-mac-ru.png" width="300" alt="Скачать для Mac"></a>
+<a href="https://github.com/egorka172024/music-bingo/releases/latest/download/Music-Bingo-win.exe"><img src="docs/btn-win-ru.png" width="300" alt="Скачать для Windows"></a>
+</p>
 
 После установки программа откроется на английском. Русский включается в настройках: кнопка справа вверху, первая строка.
 
