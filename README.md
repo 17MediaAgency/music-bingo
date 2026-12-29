@@ -11,8 +11,8 @@ Bingo for a night with friends, played with songs instead of numbers. Pick a fol
 ### Download
 
 <p>
-<a href="https://github.com/egorka172024/music-bingo/releases/latest/download/Music-Bingo-mac.dmg"><img src="docs/btn-mac.png" width="300" alt="Download for Mac"></a>
-<a href="https://github.com/egorka172024/music-bingo/releases/latest/download/Music-Bingo-win.exe"><img src="docs/btn-win.png" width="300" alt="Download for Windows"></a>
+<a href="https://github.com/17MediaAgency/music-bingo/releases/latest/download/Music-Bingo-mac.dmg"><img src="docs/btn-mac.png" width="300" alt="Download for Mac"></a>
+<a href="https://github.com/17MediaAgency/music-bingo/releases/latest/download/Music-Bingo-win.exe"><img src="docs/btn-win.png" width="300" alt="Download for Windows"></a>
 </p>
 
 ![A song is playing](docs/song-en.png)
